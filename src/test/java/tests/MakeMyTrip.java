@@ -26,7 +26,6 @@ import com.aventstack.extentreports.Status;
 import Utilities.CommonMethods;
 import Utilities.EmailReportSender;
 import Utilities.ExtentManager;
-import io.github.bonigarcia.wdm.WebDriverManager;
 
 class MakeMyTrip {
 
@@ -63,7 +62,6 @@ class MakeMyTrip {
 			downloadDir.mkdirs();
 
 		// Setup WebDriverManager and ChromeOptions
-		WebDriverManager.chromedriver().setup();
 		Map<String, Object> prefs = new HashMap<>();
 		prefs.put("download.default_directory", downloadPath.replace("/", "\\"));
 		prefs.put("download.prompt_for_download", false);
